@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eeeef0"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34343a"/><stop offset=".45" stop-color="#17171a"/><stop offset="1" stop-color="#0b0b0d"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd84a"/><stop offset="1" stop-color="#fdb913"/></linearGradient>
+</defs>
+<rect x="100" y="108" width="824" height="824" rx="186" fill="#000" fill-opacity=".10"/>
+<rect x="100" y="100" width="824" height="824" rx="186" fill="url(#tile)"/>
+<rect x="102" y="102" width="820" height="820" rx="184" fill="none" stroke="#000" stroke-opacity=".09" stroke-width="4"/>
+<path d="M212 790H812" fill="none" stroke="url(#sun)" stroke-width="124" stroke-linecap="round"/>
+<g transform="translate(512 770) scale(1.34)">
+<path d="M-158 -452H158V-366H-158Z" fill="url(#sun)"/>
+<path d="M-158 -366H158C206 -236 110 -104 0 0C-110 -104 -206 -236 -158 -366Z" fill="url(#ink)"/>
+<circle cx="0" cy="-226" r="52" fill="#fff"/>
+</g>
+</svg>
